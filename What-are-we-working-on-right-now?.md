@@ -2,7 +2,6 @@ Currently working on:
 - Saving BME280 data in a SQL database
 - CNN model for classifying numbers near artworks
 - 3d model of the case
-- 
 
 
 Future features:
